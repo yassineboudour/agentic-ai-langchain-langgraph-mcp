@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LangGraph Studio & runtime state
+.langgraph_api/
+
+# Vector stores & local SQLite databases
+chroma_db/
+chroma_db_langgraph/
+chroma_sav/
+*.sqlite
+*.sqlite3
+*.db
